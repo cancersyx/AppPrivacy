@@ -1,0 +1,10 @@
+{
+  "version": "0.1.0",
+  "date": "2026-12-07",
+  "notes": [
+    "首个正式版本发布",
+    "新增图片文字提取、定时关机/重启、号码归属地、网红壁纸、电脑壁纸等工具",
+    "新增 JSON 转 YAML、文件哈希、检查更新等开发者与设置功能"
+  ],
+  "downloadUrl": "https://github.com/cancersyx/AppPrivacy/releases"
+}
